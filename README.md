@@ -3,7 +3,7 @@
 A React app that shows a random joke and loads a new one on click.
 
 ## Live Link 
-    https://jokes-viewer-application-lemon.vercel.app/
+    Open https://jokes-viewer-application-lemon.vercel.app/
 
 ## Tech stack
 
@@ -34,4 +34,4 @@ pnpm install
 pnpm dev
 ```
 
-Open http://localhost:5173
+Open http://localhost:
