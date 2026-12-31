@@ -2,8 +2,9 @@
 
 A React app that shows a random joke and loads a new one on click.
 
-## Live Link 
-    Open https://jokes-viewer-application-lemon.vercel.app/
+## Live Link
+
+https://jokes-viewer-application-lemon.vercel.app/
 
 ## Tech stack
 
@@ -28,10 +29,7 @@ React 19, Vite, Fetch API, FreeAPI
 You need Node.js 22.13+ and pnpm.
 
 ```bash
-git clone https://github.com/HiteshChoudhary4554/Jokes-Viewer-Application.git
+git clone [https://github.com/HiteshChoudhary4554/Jokes-Viewer-Application.git](https://github.com/HiteshChoudhary4554/Jokes-Viewer-Application.git)
 cd Jokes-Viewer-Application
 pnpm install
 pnpm dev
-```
-
-Open http://localhost:
