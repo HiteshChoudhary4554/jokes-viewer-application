@@ -3,7 +3,7 @@
 A React app that shows a random joke and loads a new one on click.
 
 ## Live Link 
-    (https://jokes-viewer-application-lemon.vercel.app/)
+    https://jokes-viewer-application-lemon.vercel.app/
 
 ## Tech stack
 
